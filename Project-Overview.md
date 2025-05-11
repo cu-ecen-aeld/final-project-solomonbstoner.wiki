@@ -42,4 +42,5 @@ TBD: Fill in this section for group projects, delete it for individual projects
 TBD: list members.  List high level role in the project for each member
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+
+[View Project Schedule](https://github.com/users/solomonbstoner/projects/2/)
