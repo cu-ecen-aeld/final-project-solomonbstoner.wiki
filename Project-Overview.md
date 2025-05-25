@@ -1,45 +1,35 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
-
 # Overview
-TBD: Add your project overview, including goals and motivation.
-Include at least one block diagram showing all hardware components and interactions.
+This project is purely to understand the basics of kernel driver development. It serves no actual use case.
 
+This project will build on the materials from the first two modules. It will run on a Raspberry Pi 3 Model B, and print the contents of the aesd-char-driver onto an external OLED or LCD screen connected to it via I2C or SPI. This is illustrated in the diagram below.
+
+![aesd-final-proj-diagram drawio](https://github.com/user-attachments/assets/40fabe12-230e-40b4-bafc-5488f56699f0)
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+Yocto
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
-
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+1. Raspberry Pi 3
+2. Nokia LCD screen OR an 1.3" OLED screen
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+
+- [Nokia 3110/5110 library](https://os.mbed.com/users/eencae/code/N5110/)
+- [swupdate](https://github.com/sbabic/swupdate) OR [mender](https://mender.io) for the updating schemes
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+aesdchardriver will be modified and used in this project
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+- Driver for the chosen LCD or OLED screen
+- The update scheme
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+No [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) will be used
 
 # Source Code Organization
-TBD: Modify the content below:
 
-Buildroot or Yocto Repository will be hosted at [TBD]
-
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
-
-# Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
-
-## Team project members:
-
-TBD: list members.  List high level role in the project for each member
+Buildroot or Yocto Repository will be hosted at [this repo](https://github.com/solomonbstoner/final-project-assignment-aesd)
 
 # Schedule Page
 
